@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Registrations</title>
+</head>
+<body>
+    <h2>📋 Registered Events</h2>
+
+    {% for reg in registrations %}
+        <p>
+            {{ reg.name }} - {{ reg.event.title }}
+            <a href="{% url 'cancel_registration' reg.id %}">Cancel</a>
+        </p>
+    {% endfor %}
+</body>
+</html>
